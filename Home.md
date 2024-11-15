@@ -1,1 +1,1 @@
-Welcome to the Aiahoid.ee wiki!
+https://www.aiahoid.ee/
