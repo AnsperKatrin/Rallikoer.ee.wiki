@@ -1,5 +1,6 @@
-Algne veebileht: https://www.aiahoid.ee/
+Algne veebileht: https://rallikoer.ee/
 
-Analüüs: https://www.figma.com/design/46YXKoWFu5JEVqRDRoYAs5/Aiahoid.ee?node-id=0-1&t=K1atIKuXSKKuYbCP-1
+Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=0-1&p=f&t=z9xLrnJQmZYFrMs7-0
 
-Algne disain: https://ta23ansper.itmajakas.ee/business_site/
+* Olemas oma logo: 
+![RallikoerLogo](https://github.com/user-attachments/assets/ac30c2cd-7a73-4f30-b1b3-e60cd2ef4826)
