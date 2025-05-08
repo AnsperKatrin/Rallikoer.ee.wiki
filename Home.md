@@ -15,3 +15,21 @@ Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=
 * Treeneritele eraldi meilikirjutamisvõimalus
 
 * Halli rentimisel oma andmebaas google drives. Neile see meeldib. Broneerimine jääks läbi meili, aga kalender võiks näidata millal hall kinni on.
+
+
+# Jälle koosolek
+
+
+* Tahavad seda kuvada rallikuulekuse lehel:
+[RK_rajaplaan_2025.xlsx](https://github.com/user-attachments/files/20109191/RK_rajaplaan_2025.xlsx)
+
+* Kuuluvad nyyd kenneliliitu https://kennelliit.ee/ ja tahavad seda logo oma lehel kuvada koos lingiga.
+
+* Koerte teinekordne registreerimine võiks olla juba hiljem mälus.
+
+* Kas koerte registreerimine saaks röia läbi registreerimisnumbri? https://register.kennelliit.ee/index.php?page=dogCard&dogId=199827&fbclid=IwY2xjawKJ1U1leHRuA2FlbQIxMABicmlkETFGQkRqMUZUZ1hZcDNqc2FtAR6W2SctuExBwDD6xiUxDbswWIqkSH055W-s7Tk3oMuWiwJv71cQ4vh07ve2sA_aem_MXHoWZ9ivW4-dOISA8nF3Q
+
+* Kuidas kuvatakse registreerinuid postitaja meilis, et nende tööd lihtsamaks teha?
+
+* Mingi lehekülg on veel: https://www.sportkoer.com/prox/search.php?fbclid=IwY2xjawKJ1cxleHRuA2FlbQIxMABicmlkETFGQkRqMUZUZ1hZcDNqc2FtAR6sFpxyVgCnQkpQTUnXalTLJoMnTpyx0EkU_ft7-B1--R0ASaqBqvXCxfTPpA_aem_FIPrleBuiuhPI8YMW4beRQ
+
