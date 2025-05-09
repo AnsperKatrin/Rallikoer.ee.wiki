@@ -1,4 +1,5 @@
 Algne veebileht: https://rallikoer.ee/
+# Koosolek
 
 Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=0-1&p=f&t=z9xLrnJQmZYFrMs7-0
 
@@ -9,6 +10,8 @@ Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=
 ![cropped-277169242_101795575822504_8645215063928033582_n](https://github.com/user-attachments/assets/de365cf7-5f2f-439b-ab74-c343e8e3be4f)
 
 * Soovivad koomiksi stiili, aga mitte lapsikut. Sihtgrupp ikkagi täiskasvanud. 
+
+# Jälle koosolek
 
 * Soovivad sarnast kalendrit: https://www.agilitykoer.ee/?controller=competitions 
 
