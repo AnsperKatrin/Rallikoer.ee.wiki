@@ -20,6 +20,21 @@ Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=
 * Halli rentimisel oma andmebaas google drives. Neile see meeldib. Broneerimine jääks läbi meili, aga kalender võiks näidata millal hall kinni on.
 
 
+# WP Pluginad
+1. Elementor ja Pro
+2. Maintenance
+3.Contact form 7 
+4. Yoast SEO 
+5. Wordfence Security 
+6. WP Booking System
+7.The Events Calendar
+8. Events Manager
+9. Tablepress
+10. Custom Post UI
+11. Advanced Custom Fields
+12. Küpsiste luba?
+
+
 # Jälle koosolek
 
 
