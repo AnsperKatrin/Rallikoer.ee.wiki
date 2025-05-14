@@ -36,3 +36,13 @@ Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=
 
 * Mingi lehekülg on veel: https://www.sportkoer.com/prox/search.php?fbclid=IwY2xjawKJ1cxleHRuA2FlbQIxMABicmlkETFGQkRqMUZUZ1hZcDNqc2FtAR6sFpxyVgCnQkpQTUnXalTLJoMnTpyx0EkU_ft7-B1--R0ASaqBqvXCxfTPpA_aem_FIPrleBuiuhPI8YMW4beRQ
 
+# Koosolek
+
+* Saadavad oma tekstid, lisavad järjest pilte.
+* Tahavad kuvada põhilisi sponsoreid, mitte kõiki.
+* uus mõte kuvada võistlue planeerimise faili.
+* Lehel lingid, nupud töötavad.
+* Kõik vaated toimivad.
+
+
+
