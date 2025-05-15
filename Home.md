@@ -1,4 +1,4 @@
-Algne veebileht: https://rallikoer.ee/
+Algne veebileht: [https://web.archive.org/web/20240323065236/https://rallikoer](https://web.archive.org/web/20240323065236/https:/rallikoer.ee/)[.](https://web.archive.org/web/20240323065236/https:/rallikoer.ee/)[e](https://web.archive.org/web/20240323065236/https:/rallikoer.ee/)[e](https://web.archive.org/web/20240323065236/https:/rallikoer.ee/)[/](https://web.archive.org/web/20240323065236/https:/rallikoer.ee/)
 # Koosolek
 
 Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=0-1&p=f&t=z9xLrnJQmZYFrMs7-0
