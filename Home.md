@@ -23,11 +23,11 @@ Analüüs: https://www.figma.com/board/k8mdjIFTUQXO8gOZuffBtO/Rallikoer?node-id=
 # WP Pluginad
 1. Elementor ja Pro
 2. Maintenance
-3.Contact form 7 
+3. Contact form 7 
 4. Yoast SEO 
 5. Wordfence Security 
 6. WP Booking System
-7.The Events Calendar
+7. The Events Calendar
 8. Events Manager
 9. Tablepress
 10. Custom Post UI
